@@ -19,6 +19,9 @@ hl.bind("CTRL + SUPER + ALT + Slash", hl.dsp.exec_cmd("xdg-open ~/.config/hypr/c
 hl.unbind("SUPER + Tab")
 hl.bind("SUPER + Tab", hl.dsp.exec_cmd(scripts .. "/ws12-mode.sh next"), { description = "User: Next workspace" })
 hl.bind("SUPER + SHIFT + Tab", hl.dsp.exec_cmd(scripts .. "/ws-cycle.sh prev"), { description = "User: Previous workspace" })
+-- Tombol samping mouse: 276 = next, 275 = prev (menggantikan back/forward di browser)
+hl.bind("mouse:276", hl.dsp.exec_cmd(scripts .. "/ws12-mode.sh next"), { description = "User: Next workspace" })
+hl.bind("mouse:275", hl.dsp.exec_cmd(scripts .. "/ws-cycle.sh prev"), { description = "User: Previous workspace" })
 
 -- Alt+Tab: pindah fokus antar window di workspace aktif
 hl.bind("ALT + Tab", hl.dsp.window.cycle_next(), { description = "User: Next window" })
